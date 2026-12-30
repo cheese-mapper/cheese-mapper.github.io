@@ -29,7 +29,7 @@ p{margin:14px 0 0;max-width:62ch}
 .btn:hover{background:#ffd675}
 .feat{display:grid;gap:32px 48px;margin-top:40px}
 .feat p{margin-top:8px}
-.crop{height:clamp(280px,42vw,560px);background:url(assets/city-map.png) 66% 62%/max(1300px,150%)}
+.crop{height:clamp(280px,42vw,560px);background:url(assets/town-map.svg) 42% 45%/cover}
 .shot{border-radius:8px}
 figure{margin:0}figcaption{font-size:14px;margin-top:10px}
 ol{padding-left:1.3em;margin:20px 0 0}li{margin-top:26px;padding-left:6px}li::marker{font-weight:800}
