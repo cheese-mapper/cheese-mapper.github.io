@@ -167,7 +167,7 @@ o = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 680"><defs>
 <linearGradient id="i"><stop offset="0" stop-color="#d9951f"/><stop offset="1" stop-color="#f3b43a"/></linearGradient>
 <clipPath id="a"><path d="M0 0L{f(p1)} A330 330 0 1 0 {f(p2)} Z"/></clipPath><clipPath id="b"><path d="M0 0L{f(p1)} A330 330 0 0 1 {f(p2)} Z"/></clipPath>
 <g id="t">{chr(10).join(svg)}</g></defs>
-<ellipse cx="420" cy="440" rx="385" ry="222" fill="#062a1c"/>
+<ellipse cx="420" cy="440" rx="385" ry="222" fill="#e4eae5"/>
 <path d="M370 270L{f(s1)} L{f(dn(s1))} L370 375Z" fill="url(#i)"/>{hole("#a8650f", [(470,345,17,13),(590,375,22,16),(640,420,10,8)])}
 <path d="M700 270{A}1 {f(s1)} L{f(dn(s1))}{A}0 700 375Z" fill="#8f3d0b"/>
 <path d="M{f(s2)}{A}1 40 270V375{A}0 {f(dn(s2))}Z" fill="url(#r)"/>

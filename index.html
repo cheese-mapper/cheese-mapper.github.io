@@ -11,18 +11,28 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="band green top"><nav class="in" aria-label="Main">
+<header class="band top"><nav class="in" aria-label="Main">
 <a class="brand" href="./"><img src="assets/icon.svg" width="34" height="34" alt="">CheeseMapper</a>
-<a href="#features">Features</a><a href="#build">Build it</a><a href="https://github.com/thomascuriger/cheese-mapper">GitHub</a>
+<a href="#projects">Projects</a><a href="#features">Features</a><a href="#indoor">Indoor maps</a><a href="#build">Build it</a>
 </nav></header>
 <main>
-<section class="band green hero"><div class="in">
+<section class="band hero"><div class="in">
 <div>
 <h1>Draw orienteering maps, free and open source</h1>
 <p>CheeseMapper is a fork of OpenOrienteering Mapper, a complete program for drawing maps for the orienteering sport.</p>
-<div class="acts"><a class="btn" href="#build">Build it on Windows</a><a href="https://github.com/thomascuriger/cheese-mapper">View the source</a></div>
+<div class="acts"><a class="btn" href="#build">Build it on Windows</a><a href="#projects">See the projects</a></div>
 </div>
 <img src="assets/cheese.svg" width="850" height="680" alt="A wheel of cheese whose surface is an orienteering map: contour lines, forest, paths, a purple course, and cheese holes drawn as lakes. One wedge is cut out.">
+</div></section>
+
+<section class="band" id="projects"><div class="in">
+<h2>Two projects</h2>
+<div class="feat">
+<div class="card"><h3>CheeseMapper</h3><p>The map editor. Draw orienteering maps by hand with standard symbol sets, on top of images, GPS tracks or existing OCAD files, then print or export them.</p>
+<p class="repo"><a href="https://github.com/thomascuriger/cheese-mapper">cheese-mapper on GitHub</a></p></div>
+<div class="card"><h3>Indoor map generator</h3><p>A command line tool. Give it photos and videos of a building, and Claude works out rooms, doors, stairs and dimensions. You get a draft indoor map to correct in CheeseMapper.</p>
+<p class="repo"><a href="https://github.com/thomascuriger/cheese-mapper-indoor-gen-cli">cheese-mapper-indoor-gen-cli on GitHub</a></p></div>
+</div>
 </div></section>
 
 <section class="band" id="features"><div class="in">
@@ -35,16 +45,27 @@
 </div>
 </div></section>
 
-<div class="crop" role="img" aria-label="Sprint orienteering map of a fictional town: old town, river, castle hill, park and suburbs, with a purple course"></div>
+<div class="band flush"><div class="in crop" role="img" aria-label="Sprint orienteering map of a fictional town: old town, river, castle hill, park and suburbs, with a purple course"></div></div>
 
-<section class="band yellow"><div class="in two">
+<section class="band"><div class="in two">
 <div><h2>Every symbol one click away</h2><p>Pick a symbol on the right and draw on the left. Points, paths, freehand lines, circles, rectangles and text each have their own tool.</p>
 <p><a href="https://www.openorienteering.org/mapper-manual/">Read the OpenOrienteering manual</a></p></div>
 <figure><img class="shot" src="assets/main-window.png" width="850" height="542" loading="lazy" alt="Main window with drawing toolbar, map canvas and symbol palette"><figcaption>Screenshot from the OpenOrienteering Mapper manual</figcaption></figure>
 </div></section>
 
+<section class="band" id="indoor"><div class="in two">
+<div><h2>From a video to an indoor map</h2><p>Put your footage into one folder per floor and run one command. The tool lines up the floors on their staircases and writes a map with ISInOM 2027 symbols at 1:700.</p>
+<pre tabindex="0">School/
+  EG/         tour.mp4
+  1. stock/   tour.mp4  stairs.jpg
+  2. stock/   tour.mp4</pre>
+<p>It needs Node.js and Claude Code. Your images are sent to Anthropic for analysis. The dimensions are estimates, so check the map on site.</p>
+<p><a href="https://github.com/thomascuriger/cheese-mapper-indoor-gen-cli#readme">Read how to use it</a></p></div>
+<figure><img class="shot" src="assets/indoor-map.svg" width="700" height="620" loading="lazy" alt="Indoor map of two floors, each with a corridor, four rooms and the same staircase marked A, red for up and blue for down"><figcaption>Generated from a rendered walk through a small test building</figcaption></figure>
+</div></section>
+
 <section class="band" id="build"><div class="in two" style="align-items:start">
-<div><h2>Build it on Windows</h2><p>CheeseMapper has no ready-made download yet, so for now you compile it yourself.</p>
+<div><h2>Build CheeseMapper on Windows</h2><p>CheeseMapper has no ready-made download yet, so for now you compile it yourself.</p>
 <p>Just want to draw maps today? Use the <a href="https://github.com/OpenOrienteering/mapper/releases">official OpenOrienteering releases</a> for Windows, macOS, Linux and Android.</p></div>
 <ol style="margin-top:0">
 <li style="margin-top:0"><h3>Install MSYS2</h3><p>Get it from <a href="https://www.msys2.org/">msys2.org</a>, open the “MSYS2 UCRT64” terminal and update it. If the window closes, open it again and repeat.</p><pre tabindex="0">pacman -Syu</pre></li>
@@ -60,10 +81,10 @@ cmake --build build
 </ol>
 </div></section>
 </main>
-<footer class="band green"><div class="in">
+<footer class="band"><div class="in">
 <h2>Built on OpenOrienteering</h2>
-<p>CheeseMapper is an independent fork and not an official OpenOrienteering product. The program and the screenshot come from the <a href="https://www.openorienteering.org/" style="display:inline;margin:0">OpenOrienteering</a> developers. Licensed under the GNU General Public License, version 3. The town and the cheese terrain on this page are invented.</p>
-<div style="margin-top:18px"><a href="https://github.com/thomascuriger/cheese-mapper">CheeseMapper on GitHub</a><a href="https://github.com/OpenOrienteering/mapper">Original project</a><a href="https://github.com/thomascuriger/cheese-mapper/blob/master/COPYING">License</a></div>
+<p>CheeseMapper is an independent fork and not an official OpenOrienteering product. The map editor and the screenshot come from the <a href="https://www.openorienteering.org/" style="display:inline;margin:0">OpenOrienteering</a> developers. Licensed under the GNU General Public License, version 3. The town and the cheese terrain on this page are invented.</p>
+<div style="margin-top:18px"><a href="https://github.com/thomascuriger/cheese-mapper">CheeseMapper on GitHub</a><a href="https://github.com/thomascuriger/cheese-mapper-indoor-gen-cli">Indoor map generator on GitHub</a><a href="https://github.com/OpenOrienteering/mapper">Original project</a><a href="https://github.com/thomascuriger/cheese-mapper/blob/master/COPYING">License</a></div>
 </div></footer>
 </body>
 </html>
