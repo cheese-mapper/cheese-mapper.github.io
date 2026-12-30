@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CheeseMapper</title>
+<meta name="description" content="CheeseMapper is a free, open source program for drawing orienteering maps. A fork of OpenOrienteering Mapper.">
+<meta property="og:title" content="CheeseMapper">
+<meta property="og:description" content="Free, open source software for drawing orienteering maps.">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="band green top"><nav class="in" aria-label="Main">
+<a class="brand" href="./"><img src="assets/icon.svg" width="34" height="34" alt="">CheeseMapper</a>
+<a href="#features">Features</a><a href="#build">Build it</a><a href="https://github.com/thomascuriger/cheese-mapper">GitHub</a>
+</nav></header>
+<main>
+<section class="band green hero"><div class="in">
+<div>
+<h1>Draw orienteering maps, free and open source</h1>
+<p>CheeseMapper is a fork of OpenOrienteering Mapper, a complete program for drawing maps for the orienteering sport.</p>
+<div class="acts"><a class="btn" href="#build">Build it on Windows</a><a href="https://github.com/thomascuriger/cheese-mapper">View the source</a></div>
+</div>
+<img src="assets/cheese.svg" width="850" height="680" alt="A wheel of cheese whose surface is an orienteering map: contour lines, forest, paths, a purple course, and cheese holes drawn as lakes. One wedge is cut out.">
+</div></section>
+
+<section class="band" id="features"><div class="in">
+<h2>From blank sheet to printed map</h2>
+<div class="feat">
+<div><h3>Symbol sets included</h3><p>Start with ISOM 2017-2 for forest, ISSprOM 2019 for sprint, ISMTBOM for mountain bike or ISSkiOM 2019 for ski orienteering, plus a set for course design.</p></div>
+<div><h3>Works with your existing files</h3><p>Open and save OCAD files. Exchange vector data such as GPX and DXF through GDAL.</p></div>
+<div><h3>Draw over what you know</h3><p>Load images, GPS tracks or other maps as templates beneath your drawing, and georeference the map to real coordinates.</p></div>
+<div><h3>Courses for other tools</h3><p>Export a simple course as IOF Data Standard 3.0 or KML.</p></div>
+</div>
+</div></section>
+
+<div class="crop" role="img" aria-label="Detail of a sprint map of a city district with buildings, streets and gardens"></div>
+
+<section class="band yellow"><div class="in two">
+<div><h2>Every symbol one click away</h2><p>Pick a symbol on the right and draw on the left. Points, paths, freehand lines, circles, rectangles and text each have their own tool.</p>
+<p><a href="https://www.openorienteering.org/mapper-manual/">Read the OpenOrienteering manual</a></p></div>
+<figure><img class="shot" src="assets/main-window.png" width="850" height="542" loading="lazy" alt="Main window with drawing toolbar, map canvas and symbol palette"><figcaption>Screenshot from the OpenOrienteering Mapper manual</figcaption></figure>
+</div></section>
+
+<section class="band" id="build"><div class="in two" style="align-items:start">
+<div><h2>Build it on Windows</h2><p>CheeseMapper has no ready-made download yet, so for now you compile it yourself.</p>
+<p>Just want to draw maps today? Use the <a href="https://github.com/OpenOrienteering/mapper/releases">official OpenOrienteering releases</a> for Windows, macOS, Linux and Android.</p></div>
+<ol style="margin-top:0">
+<li style="margin-top:0"><h3>Install MSYS2</h3><p>Get it from <a href="https://www.msys2.org/">msys2.org</a>, open the “MSYS2 UCRT64” terminal and update it. If the window closes, open it again and repeat.</p><pre tabindex="0">pacman -Syu</pre></li>
+<li><h3>Install the tools and libraries</h3><pre tabindex="0">P=mingw-w64-ucrt-x86_64
+pacman -S --needed git $P-{cmake,ninja,gcc,doxygen,pkgconf} \
+  $P-{gdal,proj,polyclipping,zlib} \
+  $P-qt5-{base,tools,imageformats,location,sensors,serialport,translations}</pre></li>
+<li><h3>Compile and start</h3><pre tabindex="0">git clone https://github.com/thomascuriger/cheese-mapper.git
+cd cheese-mapper
+cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
+cmake --build build
+./build/src/Mapper.exe</pre></li>
+</ol>
+</div></section>
+</main>
+<footer class="band green"><div class="in">
+<h2>Built on OpenOrienteering</h2>
+<p>CheeseMapper is an independent fork and not an official OpenOrienteering product. The program, the example map and the screenshot come from the <a href="https://www.openorienteering.org/" style="display:inline;margin:0">OpenOrienteering</a> developers. Licensed under the GNU General Public License, version 3.</p>
+<div style="margin-top:18px"><a href="https://github.com/thomascuriger/cheese-mapper">CheeseMapper on GitHub</a><a href="https://github.com/OpenOrienteering/mapper">Original project</a><a href="https://github.com/thomascuriger/cheese-mapper/blob/master/COPYING">License</a></div>
+</div></footer>
+</body>
+</html>
