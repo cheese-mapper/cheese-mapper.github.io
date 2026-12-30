@@ -4,6 +4,10 @@
 <path d="M270 462L450 462L450 410L270 410Z" fill="#fff"/>
 <path d="M110 590L230 590L230 510L110 510Z" fill="#fff"/>
 <path d="M230 590L450 590L450 510L230 510Z" fill="#fff"/>
+<path d="M380 464.8L399.3 464.8L412.2 486L380 486Z" fill="#f2bfff"/>
+<path d="M399.3 464.8L444.4 464.8L444.4 507.2L380 507.2L380 486L412.2 486Z" fill="#e8483f"/>
+<path d="M399.3 464.8L412.2 486" fill="none" stroke="#fff" stroke-width="5.6"/>
+<path d="M380 486L423.2 486" fill="none" stroke="#17231d" stroke-width="5.6"/>
 <path d="M110 590L450 590L450 410L110 410Z" fill="none" stroke="#17231d" stroke-width="11.2"/>
 <path d="M110 510L191 510" fill="none" stroke="#17231d" stroke-width="5.6"/>
 <path d="M209 510L261 510" fill="none" stroke="#17231d" stroke-width="5.6"/>
@@ -13,10 +17,6 @@
 <path d="M319 462L450 462" fill="none" stroke="#17231d" stroke-width="5.6"/>
 <path d="M230 590L230 510" fill="none" stroke="#17231d" stroke-width="5.6"/>
 <path d="M270 462L270 410" fill="none" stroke="#17231d" stroke-width="5.6"/>
-<path d="M380 462L401 462L415 486L380 486Z" fill="#f2bfff"/>
-<path d="M401 462L450 462L450 510L380 510L380 486L415 486Z" fill="#e8483f"/>
-<path d="M401 462L415 486" fill="none" stroke="#fff" stroke-width="5.6"/>
-<path d="M380 486L426 486" fill="none" stroke="#17231d" stroke-width="5.6"/>
 <text x="492" y="503" font-size="48" text-anchor="middle" fill="#a100b8">A</text>
 <text x="550" y="590" font-size="150" fill="#4da6ff">1</text>
 <path d="M10 310L690 310" fill="none" stroke="#4da6ff" stroke-width="10"/>
@@ -27,6 +27,10 @@
 <path d="M310 210L450 210L450 130L310 130Z" fill="#fff"/>
 <rect x="205.6" y="165.6" width="8.8" height="8.8" fill="#17231d"/>
 <rect x="165.6" y="165.6" width="8.8" height="8.8" fill="#17231d"/>
+<path d="M380 127.2L399.3 127.2L412.2 106L380 106Z" fill="#e8483f"/>
+<path d="M399.3 127.2L444.4 127.2L444.4 84.8L380 84.8L380 106L412.2 106Z" fill="#4b95dc"/>
+<path d="M399.3 127.2L412.2 106" fill="none" stroke="#fff" stroke-width="5.6"/>
+<path d="M380 106L423.2 106" fill="none" stroke="#17231d" stroke-width="5.6"/>
 <path d="M110 210L450 210L450 30L110 30Z" fill="none" stroke="#17231d" stroke-width="11.2"/>
 <path d="M110 130L241 130" fill="none" stroke="#17231d" stroke-width="5.6"/>
 <path d="M259 130L331 130" fill="none" stroke="#17231d" stroke-width="5.6"/>
@@ -36,10 +40,6 @@
 <path d="M260 82L450 82" fill="none" stroke="#17231d" stroke-width="5.6"/>
 <path d="M310 210L310 130" fill="none" stroke="#17231d" stroke-width="5.6"/>
 <path d="M210 82L210 30" fill="none" stroke="#17231d" stroke-width="5.6"/>
-<path d="M380 130L401 130L415 106L380 106Z" fill="#e8483f"/>
-<path d="M401 130L450 130L450 82L380 82L380 106L415 106Z" fill="#4b95dc"/>
-<path d="M401 130L415 106" fill="none" stroke="#fff" stroke-width="5.6"/>
-<path d="M380 106L426 106" fill="none" stroke="#17231d" stroke-width="5.6"/>
 <text x="492" y="123" font-size="48" text-anchor="middle" fill="#a100b8">A</text>
 <text x="550" y="210" font-size="150" fill="#4da6ff">2</text>
 </svg>
