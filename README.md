@@ -10,6 +10,7 @@ The screenshot in `assets/` comes from OpenOrienteering Mapper (GPLv3, see `LICE
 
 The maps are fictional and generated (Python with numpy, shapely, contourpy):
 `python tools/town.py assets/town-map.svg` and `python tools/cheese.py assets/cheese.svg`.
-`assets/indoor-map.svg` shows the plans the indoor map generator made of its synthetic test building.
+`assets/indoor-map.svg` shows what the indoor map generator made of its rendered test school.
+`tools/indoor-map.mjs` draws it from the plans.
 
 The Rubik font is under the SIL Open Font License (`assets/rubik-LICENSE.txt`).
